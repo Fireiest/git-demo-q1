@@ -1,5 +1,5 @@
 def greet():
-    print("Hello from feature-a!")
+    print("Hello from feature-a and feature-b!")
 
 
 if __name__ == "__main__":
